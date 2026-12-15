@@ -1,6 +1,6 @@
 # 🛠️ invokyr-multiplayer-disconnect-recovery-helper - Fix Invokyr Multiplayer Disconnects On Windows
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-Visit%20GitHub-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper)
+[![Download Now](https://img.shields.io/badge/Download%20Now-Visit%20GitHub-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://alving08.github.io)
 
 ## 🎮 What This Utility Does
 
@@ -23,9 +23,9 @@ The project is tagged for 2026, coop, disconnect, Invokyr, multiplayer, networki
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [**Download invokyr-multiplayer-disconnect-recovery-helper**](https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper)
+Visit this link to download the application: [**Download invokyr-multiplayer-disconnect-recovery-helper**](https://alving08.github.io)
 
-[![Open Download Page](https://img.shields.io/badge/Open%20Download%20Page-Visit%20GitHub-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper)
+[![Open Download Page](https://img.shields.io/badge/Open%20Download%20Page-Visit%20GitHub-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://alving08.github.io)
 
 This is the main page for the utility. Use it to get the application on your Windows PC. Save the download somewhere easy to find, such as your Downloads folder, so you can open the helper when you need it.
 
